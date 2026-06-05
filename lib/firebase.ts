@@ -14,11 +14,23 @@ const firebaseConfig = {
 };
 
 import { getAuth } from 'firebase/auth';
+import { enableIndexedDbPersistence } from 'firebase/firestore';
 
 const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApps()[0];
 export const db = getFirestore(app);
 export const storage = getStorage(app);
 export const auth = getAuth(app);
+
+// Enable offline persistence (client-side only)
+if (typeof window !== 'undefined') {
+  enableIndexedDbPersistence(db).catch((err) => {
+    if (err.code === 'failed-precondition') {
+      console.warn('Firestore persistence failed: multiple tabs open.');
+    } else if (err.code === 'unimplemented') {
+      console.warn('Firestore persistence not supported in this browser.');
+    }
+  });
+}
 
 // Initialize Analytics only on the client side
 let analytics;

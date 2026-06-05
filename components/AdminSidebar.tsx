@@ -15,14 +15,14 @@ import {
 import Image from 'next/image';
 
 const navItems = [
-  { label: 'Dashboard', href: '/admin', icon: LayoutDashboard },
-  { label: 'Hero Content', href: '/admin/hero', icon: ImageIcon },
-  { label: 'Services', href: '/admin/services', icon: Briefcase },
-  { label: 'Projects', href: '/admin/projects', icon: FileText },
-  { label: 'Team', href: '/admin/team', icon: Users },
-  { label: 'Testimonials', href: '/admin/testimonials', icon: MessageSquare },
-  { label: 'Media Library', href: '/admin/media', icon: ImageIcon },
-  { label: 'Settings', href: '/admin/settings', icon: Settings },
+  { label: 'Dashboard', href: '/', icon: LayoutDashboard },
+  { label: 'Hero Content', href: '/hero', icon: ImageIcon },
+  { label: 'Services', href: '/services', icon: Briefcase },
+  { label: 'Projects', href: '/projects', icon: FileText },
+  { label: 'Team', href: '/team', icon: Users },
+  { label: 'Testimonials', href: '/testimonials', icon: MessageSquare },
+  { label: 'Media Library', href: '/media', icon: ImageIcon },
+  { label: 'Settings', href: '/settings', icon: Settings },
 ];
 
 export default function AdminSidebar() {
@@ -32,7 +32,7 @@ export default function AdminSidebar() {
     <aside className="w-64 bg-white border-r border-gray-200 h-screen sticky top-0 flex flex-col hidden md:flex">
       {/* Brand */}
       <div className="h-16 flex items-center px-6 border-b border-gray-200">
-        <Link href="/admin" className="flex items-center gap-2">
+        <Link href="/" className="flex items-center gap-2">
           <div className="relative w-8 h-8">
             <Image src="/logo-icon.png" alt="Logo" fill className="object-contain" />
           </div>

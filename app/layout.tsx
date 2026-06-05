@@ -5,6 +5,9 @@ import AdminSidebar from '@/components/AdminSidebar';
 export const metadata: Metadata = {
   title: 'Enviromate CMS',
   description: 'Content Management System',
+  icons: {
+    icon: '/logo-icon.png',
+  },
 };
 
 export default function RootLayout({
