@@ -10,6 +10,9 @@ export default function SettingsAdmin() {
     email: '',
     phone: '',
     whatsapp: '',
+    facebook: '',
+    instagram: '',
+    tiktok: '',
     nairobi: { address: '', floor: '' },
     nanyuki: { address: '', floor: '' },
     narok: { address: '', floor: '' },
@@ -29,6 +32,9 @@ export default function SettingsAdmin() {
       email: content.contact.email,
       phone: content.contact.phone,
       whatsapp: content.contact.whatsapp ?? '',
+      facebook: content.contact.facebook ?? '',
+      instagram: content.contact.instagram ?? '',
+      tiktok: content.contact.tiktok ?? '',
       nairobi: { address: nairobi?.address ?? '', floor: nairobi?.floor ?? '' },
       nanyuki: { address: nanyuki?.address ?? '', floor: nanyuki?.floor ?? '' },
       narok: { address: narok?.address ?? '', floor: narok?.floor ?? '' },
@@ -48,6 +54,9 @@ export default function SettingsAdmin() {
         email: form.email,
         phone: form.phone,
         whatsapp: form.whatsapp,
+        facebook: form.facebook,
+        instagram: form.instagram,
+        tiktok: form.tiktok,
         offices: [
           { city: 'Nairobi (HQ)', ...form.nairobi },
           { city: 'Nanyuki', ...form.nanyuki },
@@ -100,6 +109,18 @@ export default function SettingsAdmin() {
           <div>
             <label className="cms-label">WhatsApp Number</label>
             <input className="cms-input" value={form.whatsapp} onChange={e => setForm(p => ({ ...p, whatsapp: e.target.value }))} placeholder="e.g. +254 720 312 257" />
+          </div>
+          <div>
+            <label className="cms-label">Facebook URL</label>
+            <input className="cms-input" value={form.facebook} onChange={e => setForm(p => ({ ...p, facebook: e.target.value }))} placeholder="e.g. https://facebook.com/..." />
+          </div>
+          <div>
+            <label className="cms-label">Instagram URL</label>
+            <input className="cms-input" value={form.instagram} onChange={e => setForm(p => ({ ...p, instagram: e.target.value }))} placeholder="e.g. https://instagram.com/..." />
+          </div>
+          <div>
+            <label className="cms-label">TikTok URL</label>
+            <input className="cms-input" value={form.tiktok} onChange={e => setForm(p => ({ ...p, tiktok: e.target.value }))} placeholder="e.g. https://tiktok.com/@..." />
           </div>
         </div>
 

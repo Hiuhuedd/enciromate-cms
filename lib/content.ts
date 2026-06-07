@@ -114,6 +114,9 @@ export interface ContactContent {
   email: string;
   phone: string;
   whatsapp?: string;
+  facebook?: string;
+  instagram?: string;
+  tiktok?: string;
   offices: Array<{
     city: string;
     address: string;
@@ -179,6 +182,8 @@ export const defaultContent: SiteContent = {
       { title: 'Plant Hire', description: 'Top-of-the-range earth movers, transport equipment, reinforced concrete equipment, and lightweight machinery available for hire.', icon: 'Truck' },
       { title: 'Road Works', description: 'Construction and maintenance of roads and related infrastructure, utilities, and pipework — serving government and private sector clients.', icon: 'Route' },
       { title: 'Water & Sanitation', description: 'Design and construction of water supply and sanitation systems, dams, irrigation, sewerage, and drainage infrastructure.', icon: 'Droplets' },
+      { title: 'Asbestos Removal & Disposal', description: 'Safe and certified asbestos surveying, containment, dismantling, removal, and disposal according to NEMA and EMCA standards.', icon: 'Shield' },
+      { title: 'Biodigester Installation', description: 'Installation of modern, eco-friendly biodigester septic systems for sustainable wastewater management in residential and commercial properties.', icon: 'Droplets' },
     ],
   },
   consultancy: {
@@ -232,9 +237,12 @@ export const defaultContent: SiteContent = {
   contact: {
     title: 'Get In Touch',
     subtitle: 'Ready to start your project? Let\'s talk.',
-    email: 'enviromatetechnologies@gmail.com',
-    phone: '+254 720 312 257',
-    whatsapp: '+254720312257',
+    email: 'envirotechnologies@gmail.com',
+    phone: '+254113251379',
+    whatsapp: '+254113251379',
+    facebook: 'https://facebook.com/enviromatetechnologies',
+    instagram: 'https://instagram.com/enviromatetechnologies',
+    tiktok: 'https://tiktok.com/@enviromatetechnologies',
     offices: [
       { city: 'Nairobi (HQ)', address: 'Mountain Mall, Thika Road', floor: '3rd Floor, Room D8' },
       { city: 'Nanyuki', address: 'Nanyuki Business Center', floor: '2nd Floor, Room 202' },

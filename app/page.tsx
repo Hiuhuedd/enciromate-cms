@@ -93,7 +93,7 @@ export default function AdminDashboard() {
             Upload Media
           </Link>
           <a
-            href="mailto:enviromatetechnologies@gmail.com"
+            href={`mailto:${content?.contact?.email || 'envirotechnologies@gmail.com'}`}
             className="flex items-center justify-center gap-2 w-full py-3 px-4 bg-[#5dae3e] hover:bg-[#4d9432] text-white rounded-lg font-medium transition-colors shadow-sm text-center"
           >
             Review Submissions
